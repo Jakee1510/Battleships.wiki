@@ -1,12 +1,12 @@
-## 1. Team and Title Details 
+## Team and Title Details 
 asdfasdf
 
-## 2. Overview of the gameplay
+## Overview of the Gameplay
 
-## 3. Game screens and flow
+## Game Screens and Flow
 
-## 4. User Interface 
+## User Interface 
 
-## 5. Gameplay
+## Gameplay
 
-## 6. Assets
+## Assets
