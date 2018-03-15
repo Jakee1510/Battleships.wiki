@@ -7,11 +7,11 @@
 Team and Title details:
 Title of game: Battleships.
 Team members:
-• Insert name – insert id 
-• Insert name – insert id 
-• Insert name – insert id
-• Insert name – insert id 
-• Alexander T – 101065767
+*  Insert name - insert id
+*  Insert name - insert id
+*  Insert name - insert id
+*  Insert name - insert id
+*  Alexander T - 101065767
 
 
 Overview of the Gameplay:
