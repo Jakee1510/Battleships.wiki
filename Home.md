@@ -1,5 +1,5 @@
-#Welcome to the Battleships wiki!
+# Welcome to the Battleships wiki!
 
-##Contents:
+## Contents:
 
 > Game Design Document
