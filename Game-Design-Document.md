@@ -10,3 +10,4 @@ asdfasdf
 ## Gameplay
 Each player has fleet of ships randomly generated on the grid squares. Ships can be vertical or horizontal. Players take turns by selecting a coordinate on the grid squares. If the player hits the opponents ship the square gets marked with an X, they are then given one more chance to attack. If they miss, the square will then be highlighted, and the next turn will be given to the opponent. If you are the first player to sink all the opponents fleet of ships you win the game.
 ## Assets
+The battleships should have images, in this case we should have five, one each. logos is needed for the start button and exit button etc. We also need to put an audio files for example, adding an explosion sound when 2 ships hit each other and a click sound when pressing the buttons on the home screen.
