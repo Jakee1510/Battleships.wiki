@@ -9,7 +9,7 @@ Title of game: Battleships.
 Team members:
 *  Insert name - insert id
 *  Insert name - insert id
-*  Insert name - insert id
+*  Ali D - 101697115
 *  Jackson O   - 101615324
 *  Alexander T - 101065767
 
