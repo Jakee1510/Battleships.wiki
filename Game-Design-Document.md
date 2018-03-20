@@ -7,9 +7,7 @@ asdfasdf
 Diagram of Game Flow
 ![Game Flow Diagram](https://github.com/Jakee1510/Battleships/blob/master/Images/Game%20Flow%20Diagram.png)
 
-![Main Menu Screen](https://github.com/Jakee1510/Battleships/blob/master/Images/1%20Main%20Menu%20Screen%20.png)
-
-![Select Difficulty Screen](https://github.com/Jakee1510/Battleships/blob/master/Images/2%20Select%20Difficulty%20Screen%20.png)
+![Main Menu Screen](https://github.com/Jakee1510/Battleships/blob/master/Images/1%20Main%20Menu%20Screen%20.png)![Select Difficulty Screen](https://github.com/Jakee1510/Battleships/blob/master/Images/2%20Select%20Difficulty%20Screen%20.png)
 
 ![Place Ships Screen](https://github.com/Jakee1510/Battleships/blob/master/Images/3%20Place%20Ships%20Screen.png)
 
