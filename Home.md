@@ -4,9 +4,9 @@
 
 > Game Design Document
 
-Team and Title details:
-Title of game: Battleships.
-Team members:
+# Team and Title details:
+## Title of game: Battleships.
+## Team members:
 *  Insert name - insert id
 *  Insert name - insert id
 *  Ali D - 101697115
