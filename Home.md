@@ -14,7 +14,7 @@
 *  Alexander T - 101065767
 
 
-Overview of the Gameplay:
+**Overview of the Gameplay:**
 
 Battleships is a game where two players are pit against one another in a battle to destroy each other’s ships.
 
