@@ -4,6 +4,8 @@ asdfasdf
 ## Overview of the Gameplay
 
 ## Game Screens and Flow
+Diagram of Game Flow
+![Game Flow Diagram]([Images/Game Flow Diagram.png])
 
 ## User Interface 
 
