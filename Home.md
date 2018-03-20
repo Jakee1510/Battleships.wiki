@@ -26,6 +26,9 @@ Battleships is a game where two players are pit against one another in a battle 
 
 * **Visual Style:** The visual style for this game is a very basic monochrome grid layout.
 
+![alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Battleship_game_board.svg/500px-Battleship_game_board.svg.png)
+
+
 * **Audio Style:** The audio style of this game is a very simple and basic beeping and buzzing to give some audio feedback about what is happening in the battle. Sounds will be played game start, on  hit, on miss, on ship destruction and on game over.
 
 
