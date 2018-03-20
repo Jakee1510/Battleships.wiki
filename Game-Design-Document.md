@@ -5,7 +5,7 @@ asdfasdf
 
 ## Game Screens and Flow
 Diagram of Game Flow
-![Game Flow Diagram]([Images/Game Flow Diagram.png])
+![Game Flow Diagram](https://github.com/Jakee1510/Battleships/blob/master/Images/Game%20Flow%20Diagram.png)
 
 ## User Interface 
 
