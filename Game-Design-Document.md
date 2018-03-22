@@ -7,6 +7,23 @@ asdfasdf
 Diagram of Game Flow
 ![Game Flow Diagram](https://github.com/Jakee1510/Battleships/blob/master/Images/Game%20Flow%20Diagram.png)
 
+- **Main Menu**
+  - This is the Main Screen of the game. Here will be the hub for most of the following screens.
+- **Select Difficulty**
+  - This screen is where player decides the difficulty of the AI
+- **About**
+  - This screen shows the player the details of the game, the developer names, and other information (such as story).
+- **Help Rules**
+  - This screen allows the player to read the rules of the game.
+- **Settings**
+  - Settings such as a potential different colour display, potential different controls will be able to be altered here.
+- **Place Ships**
+  - Before Gameplay state begins, the player will place their ships.
+- **Gameplay**
+  - The player will now be playing the game in this screen state.
+- **View High Score**
+  - The player will enter their initials, and will also see a displayed Hi-Score. 
+
 ![Main Menu Screen](https://github.com/Jakee1510/Battleships/blob/master/Images/1%20Main%20Menu%20Screen%20.png)
 
 ![Select Difficulty Screen](https://github.com/Jakee1510/Battleships/blob/master/Images/2%20Select%20Difficulty%20Screen%20.png)
