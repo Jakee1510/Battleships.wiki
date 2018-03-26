@@ -40,8 +40,8 @@ Diagram of Game Flow
   - The player will enter their initials, and will also see a displayed Hi-Score. 
 
 ## User Interface 
-**Main Menu**
-* This is the Main Screen of the game. Here will be the hub for most of the following screens.
+-**Main Menu**
+-* This is the Main Screen of the game. Here will be the hub for most of the following screens.
 **About**
 * This screen shows the player the details of the game, the developer names, and other information (such as story).
 **Help Rules**
