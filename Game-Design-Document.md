@@ -40,6 +40,11 @@ Diagram of Game Flow
   - The player will enter their initials, and will also see a displayed Hi-Score. 
 
 ## User Interface 
+**Main Menu**
+* This is the Main Screen of the game. Here will be the hub for most of the following screens.
+
+
+
 
 ## Gameplay
 Each player has fleet of ships randomly generated on the grid squares. Ships can be vertical or horizontal. Players take turns by selecting a coordinate on the grid squares. If the player hits the opponents ship the square gets marked with an X, they are then given one more chance to attack. If they miss, the square will then be highlighted, and the next turn will be given to the opponent. If you are the first player to sink all the opponents fleet of ships you win the game.
