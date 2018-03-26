@@ -40,24 +40,6 @@ Diagram of Game Flow
   - The player will enter their initials, and will also see a displayed Hi-Score. 
 
 ## User Interface 
-•	Main Menu
-o	This is the Main Screen of the game. Here will be the hub for most of the following screens.
-•	About
-o	This screen shows the player the details of the game, the developer names, and other information (such as story).
-•	Help Rules
-o	This screen allows the player to read the rules of the game.
-•	Settings
-o	Settings such as a potential different colour display, potential different controls will be able to be altered here.
-
-
-Select Difficulty
-•	This screen is where player decides the difficulty of the AI
-Place Ships
-•	Before Gameplay state begins, the player will place their ships. 
-Gameplay
-•	The player will now be playing the game in this screen state.
-View High Score
-•	The player will enter their initials, and will also see a displayed Hi-Score.
 
 ## Gameplay
 Each player has fleet of ships randomly generated on the grid squares. Ships can be vertical or horizontal. Players take turns by selecting a coordinate on the grid squares. If the player hits the opponents ship the square gets marked with an X, they are then given one more chance to attack. If they miss, the square will then be highlighted, and the next turn will be given to the opponent. If you are the first player to sink all the opponents fleet of ships you win the game.
