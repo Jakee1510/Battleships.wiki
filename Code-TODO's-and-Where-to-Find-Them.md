@@ -1,10 +1,16 @@
-**1. title**
-* **FILE:** filename
-* **LINE NUMBER:** number
+**1. FIXME: FIX OFFSET ON DEPLOYMENT GRID**
+* **FILE:** DeploymentController.vb
+* **LINE NUMBER:** 89
 
 ***
 
-**1. title**
-* **FILE:** filename
-* **LINE NUMBER:** number
+**2. FIXME: CORRECT DIRECTIONAL METHOD BUTTON TO CALL CORRECT FUNCTION**
+* **FILE:** DeploymentController.vb
+* **LINE NUMBER:** 64
+
+***
+
+**2. FIXME: CORRECT DIRECTIONAL METHOD BUTTON TO CALL CORRECT FUNCTION**
+* **FILE:** DeploymentController.vb
+* **LINE NUMBER:** 64
 
