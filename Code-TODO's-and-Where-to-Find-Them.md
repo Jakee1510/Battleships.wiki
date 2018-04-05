@@ -15,8 +15,6 @@
 * **LINE NUMBER:** 115
 ***
 
-***
-
 **4. TODO: FIX HIGHLIGHT FEEDBACK + AI DIFFICULTY**
 * **FILE:** GameController.vb
 * **LINE NUMBER:** 331
@@ -36,11 +34,5 @@
 ***
 
 **7. FIXME: NAME_WIDTH APPEARS AS 2, YET IT IS 3. LOCATE PROBLEM**
-* **FILE:** HighScoreController.vb
-* **LINE NUMBER:** 156
-
-***
-
-**8. FIXME: NAME_WIDTH APPEARS AS 2, YET IT IS 3. LOCATE PROBLEM**
 * **FILE:** HighScoreController.vb
 * **LINE NUMBER:** 156
