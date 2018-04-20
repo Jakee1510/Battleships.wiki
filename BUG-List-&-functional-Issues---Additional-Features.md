@@ -5,12 +5,13 @@ Battleship placing ships doesn’t work correctly
 o	When you first begin the program ships are able to be placed vertically, but if you change to horizontal you’re unable to change back
 -	Clicking the play button occasionally moves ships instead of begging the game
 -	Highlighted buttons don’t have any feedback. (highlighting to show button presses doesn’t work correctly)
--	
+-
 
 Gameplay Issues
 -	AI takes long amounts of time to move
 -	No Menu button on the screen, must click escape
 -	In Menu, words are small and difficult to read
+-	If you shoot the same square twice, your shots will go up, but your turn continues
 -	When the AI destroys your ship it reads “The AI destroyed the enemy’s ship”, instead of “the AI destroyed your ship”
 -	When inputting a high score, only shows 2 of the inputted letters instead of 3
 -	After you win a game, you aren’t taken directly to the leaderboard to see how you scored,
@@ -21,5 +22,5 @@ Gameplay Issues
 
 Main Menu Issues
 -	Once you select a difficulty, you’re unable to make sure your selection has gone through.  (No Highlighting and the screen returns to what it looked like previously)
--	
+-	The orientation buttons don't behave as expected- Move in weird ways, rotates oddly.	
 
